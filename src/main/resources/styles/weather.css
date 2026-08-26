@@ -1,0 +1,57 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #4a90d9, #a3c9f7);
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* --- Weather display area --- */
+.weather-view {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 20, 0.2, 0, 6);
+}
+
+.city-label {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2b3a55;
+}
+
+.weather-icon {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 8, 0.1, 0, 3);
+}
+
+.temp-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: 600;
+}
+
+.temp-min {
+    -fx-text-fill: #2b7de9;
+}
+
+.temp-max {
+    -fx-text-fill: #e2543a;
+}
+
+/* --- Input bar at the bottom --- */
+.input-bar {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-padding: 12;
+}
+
+.text-field, .date-picker {
+    -fx-background-radius: 8;
+    -fx-padding: 8;
+}
+
+.button {
+    -fx-background-color: #2b7de9;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-background-radius: 8;
+    -fx-padding: 8 16;
+}
+
+.button:hover {
+    -fx-background-color: #1e5fb8;
+}
