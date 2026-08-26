@@ -63,7 +63,7 @@ git clone https://github.com/madmadiabdallah21-max/meteo-app.git
 Se placer dans le dossier du projet :
 
 ```bash
-cd meteo-app
+cd javafx-weather-app
 ```
 
 ### Lancer l'application
